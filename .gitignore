@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime logs
+*.log
+
+# Wakeword models (downloaded separately, see docs/digital-human-wakeword.md)
+wakeword_runtime/models/
+sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/
+*.tar.bz2
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
